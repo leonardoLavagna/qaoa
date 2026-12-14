@@ -72,7 +72,9 @@ def plot_graph_partition(problem, p, mixer, x):
     )
     st.pyplot(plt)
     st.write(f"**{'Spectrum of the solutions'}**")
-    st.write(plot_histogram(counts))
+    histogram_fig = plot_histogram(counts)
+    st.pyplot(histogram_fig)
+    plt.close(histogram_fig)
 
 def solve_maxcut(p, problem, mixer):
     st.header("Solving MaxCut with QAOA...")
