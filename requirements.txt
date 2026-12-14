@@ -2,7 +2,7 @@ streamlit
 pylatexenc
 matplotlib==3.8.0
 networkx==3.1
-numpy==2,0
+numpy==2.0
 pynauty==2.8.6
 qiskit==1.0.2       
 qiskit-aer==0.14.0.1
